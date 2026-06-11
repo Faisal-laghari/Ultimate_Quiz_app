@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Quiz Challenge</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="theme-toggle">
+        <button id="themeBtn">🌙</button>
+    </div>
+
+    <div class="container">
+
+        <div class="quiz-card" id="quizCard">
+
+            <div class="header">
+
+                <h1>Ultimate Quiz Challenge</h1>
+
+                <div class="quiz-info">
+
+                    <div class="timer-box">
+                        <span id="timer">30</span>s
+                    </div>
+
+                    <div class="score-box">
+                        Score: <span id="liveScore">0</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="progress-section">
+
+                <div class="question-count">
+                    Question <span id="currentQuestion">1</span>
+                    of
+                    <span id="totalQuestions">10</span>
+                </div>
+
+                <div class="progress-container">
+                    <div id="progressBar"></div>
+                </div>
+
+            </div>
+
+            <div class="question-section">
+
+                <h2 id="question">
+                    Loading Question...
+                </h2>
+
+                <div id="answers" class="answers-container">
+
+                </div>
+
+            </div>
+
+            <div class="navigation">
+
+                <button id="nextBtn" class="btn">
+                    Next Question →
+                </button>
+
+            </div>
+
+        </div>
+
+        <div id="resultCard" class="result-card hidden">
+
+            <h2> Quiz Completed!</h2>
+
+            <div class="result-stats">
+
+                <div class="stat-box">
+                    <h3>Your Score</h3>
+                    <p id="finalScore">0/10</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>Percentage</h3>
+                    <p id="percentage">0%</p>
+                </div>
+
+            </div>
+
+            <h3 id="resultMessage"></h3>
+
+            <button id="restartBtn" class="btn">
+                Restart Quiz
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
